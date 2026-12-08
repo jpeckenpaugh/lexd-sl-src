@@ -1,0 +1,9 @@
+services:
+  lexd-sl-src:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ../config:/app/config:ro
+    environment:
+      - PYTHONUNBUFFERED=1

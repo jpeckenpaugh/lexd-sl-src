@@ -1,0 +1,14 @@
+[pipeline]
+name = "lexd-sl-src"
+master_slice_size = 480
+model_tensor_size = 240
+decimation_factor = 2
+hash_algorithm = "sha256"
+
+[geometry]
+frame_lock_index = 0
+coronal_centerline_lock = true
+
+[output]
+destination = "lexd.livive.net"
+witness_db = "witness.sqlite"

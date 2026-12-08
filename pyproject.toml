@@ -1,0 +1,15 @@
+[project]
+name = "lexd-sl-src"
+version = "0.1.0"
+description = "Reproducible upstream source provenance and tensor ingestion for ASL-LEX"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
