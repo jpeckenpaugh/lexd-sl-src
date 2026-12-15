@@ -2,3 +2,13 @@
 .pytest_cache/
 __pycache__/
 *.pyc
+*.egg-info/
+
+# Derived workspace artifacts (never commit generated media or witnesses)
+asl_ingestion_poc/
+lexd_workspace/
+*.zip
+lexd.db
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

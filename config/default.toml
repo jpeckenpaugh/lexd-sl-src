@@ -3,7 +3,12 @@ name = "lexd-sl-src"
 master_slice_size = 480
 model_tensor_size = 240
 decimation_factor = 2
+output_fps = 30
 hash_algorithm = "sha256"
+
+[encoding]
+master_webp_quality = 92
+model_webp_quality = 90
 
 [geometry]
 frame_lock_index = 0
@@ -11,4 +16,6 @@ coronal_centerline_lock = true
 
 [output]
 destination = "lexd.livive.net"
-witness_db = "witness.sqlite"
+# Consumed by lexd_sl_src.config / lexd_sl_src.witness. The notebooks and the
+# sample runner resolve relative paths against the workspace directory.
+witness_db = "lexd.db"

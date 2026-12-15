@@ -1,6 +1,10 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
 [project]
 name = "lexd-sl-src"
-version = "0.1.0"
+version = "0.2.0"
 description = "Reproducible upstream source provenance and tensor ingestion for ASL-LEX"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -10,6 +14,9 @@ dependencies = []
 dev = [
     "pytest>=8.3.0",
 ]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lexd_sl_src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
